@@ -1,41 +1,10 @@
 {
-  "generated_at": "2026-11-28 03:16",
-  "window_start": "2026-11-28",
-  "window_end": "2027-02-28",
-  "count": 25,
+  "generated_at": "2026-11-29 03:16",
+  "window_start": "2026-11-29",
+  "window_end": "2027-03-01",
+  "count": 24,
   "warnings": [],
   "events": [
-    {
-      "name": "Entrepreneurs, Innovators and Everybody, Spark Your Creative Genius Poetically!",
-      "url": "https://www.meetup.com/svsei-org/events/317351538/",
-      "start": "2026-11-29",
-      "end": null,
-      "city": "San Jose",
-      "country": "USA",
-      "online": false,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 6.0,
-      "matched": [
-        "spark"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "San Jose, USA",
-      "date_label": "Nov 29, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "d8f0e7505bcaf1f8"
-    },
     {
       "name": "AWS re:Invent 2026",
       "url": "https://reinvent.awsevents.com/",
@@ -156,7 +125,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 1, 2026",
-      "cfp_days_left": 33,
+      "cfp_days_left": 32,
       "cfp_state": "open",
       "id": "6345b6b291f66e55"
     },
@@ -187,7 +156,7 @@
       "anchor": false,
       "location": "Houston, TX, USA",
       "date_label": "Dec 4\u20135, 2026",
-      "cfp_days_left": -55,
+      "cfp_days_left": -56,
       "cfp_state": "closed",
       "id": "34d62335456f7920"
     },
@@ -283,7 +252,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -28,
+      "cfp_days_left": -29,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -435,7 +404,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -21,
+      "cfp_days_left": -22,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -495,7 +464,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 50,
+      "cfp_days_left": 49,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
