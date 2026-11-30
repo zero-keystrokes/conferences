@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29 03:16",
-  "window_start": "2026-11-29",
-  "window_end": "2027-03-01",
+  "generated_at": "2026-11-30 03:16",
+  "window_start": "2026-11-30",
+  "window_end": "2027-03-02",
   "count": 24,
   "warnings": [],
   "events": [
@@ -125,7 +125,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 1, 2026",
-      "cfp_days_left": 32,
+      "cfp_days_left": 31,
       "cfp_state": "open",
       "id": "6345b6b291f66e55"
     },
@@ -156,7 +156,7 @@
       "anchor": false,
       "location": "Houston, TX, USA",
       "date_label": "Dec 4\u20135, 2026",
-      "cfp_days_left": -56,
+      "cfp_days_left": -57,
       "cfp_state": "closed",
       "id": "34d62335456f7920"
     },
@@ -252,7 +252,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -29,
+      "cfp_days_left": -30,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -404,7 +404,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -22,
+      "cfp_days_left": -23,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -464,7 +464,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 49,
+      "cfp_days_left": 48,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
@@ -714,7 +714,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately.",
+      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately. \u00b7 [fetch failed: HTTP 403]",
       "description": "Snowflake's annual data cloud conference.",
       "tags": [
         "flagship"
