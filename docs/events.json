@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30 03:16",
-  "window_start": "2026-11-30",
-  "window_end": "2027-03-02",
-  "count": 24,
+  "generated_at": "2026-12-01 03:16",
+  "window_start": "2026-12-01",
+  "window_end": "2027-03-03",
+  "count": 23,
   "warnings": [],
   "events": [
     {
@@ -33,37 +33,6 @@
       "cfp_days_left": null,
       "cfp_state": "unknown",
       "id": "cca2516a8d5eea8c"
-    },
-    {
-      "name": "From HR Reports to People Analytics with AI",
-      "url": "https://www.meetup.com/datatalks-meetups-global/events/317427888/",
-      "start": "2026-11-30",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Analytics & Warehousing"
-      ],
-      "score": 6.0,
-      "matched": [
-        "analytics"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Nov 30, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "a0551ea78c5407e7"
     },
     {
       "name": "Beyond Analytics: Turning Microsoft Fabric Insights Into Decisions",
@@ -125,7 +94,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 1, 2026",
-      "cfp_days_left": 31,
+      "cfp_days_left": 30,
       "cfp_state": "open",
       "id": "6345b6b291f66e55"
     },
@@ -156,7 +125,7 @@
       "anchor": false,
       "location": "Houston, TX, USA",
       "date_label": "Dec 4\u20135, 2026",
-      "cfp_days_left": -57,
+      "cfp_days_left": -58,
       "cfp_state": "closed",
       "id": "34d62335456f7920"
     },
@@ -252,7 +221,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -30,
+      "cfp_days_left": -31,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -404,7 +373,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -23,
+      "cfp_days_left": -24,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -464,7 +433,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 48,
+      "cfp_days_left": 47,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
