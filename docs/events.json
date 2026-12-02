@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01 03:16",
-  "window_start": "2026-12-01",
-  "window_end": "2027-03-03",
-  "count": 23,
+  "generated_at": "2026-12-02 03:16",
+  "window_start": "2026-12-02",
+  "window_end": "2027-03-04",
+  "count": 21,
   "warnings": [],
   "events": [
     {
@@ -35,70 +35,6 @@
       "id": "cca2516a8d5eea8c"
     },
     {
-      "name": "Beyond Analytics: Turning Microsoft Fabric Insights Into Decisions",
-      "url": "https://www.meetup.com/big-data-iot-meet-up/events/317563828/",
-      "start": "2026-12-01",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering",
-        "Analytics & Warehousing"
-      ],
-      "score": 8.0,
-      "matched": [
-        "big data",
-        "analytics"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 1, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "cd9985d11ccd6c04"
-    },
-    {
-      "name": "Debezium Community Showcase",
-      "url": "https://debezium.io",
-      "start": "2026-12-01",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "conference",
-      "source": "developers.events",
-      "source_url": "https://developers.events/",
-      "cfp_url": "https://sessionize.com/debezium-community-showcase/",
-      "cfp_close": "2026-12-31",
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Streaming & Kafka"
-      ],
-      "score": 12.0,
-      "matched": [
-        "debezium"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 1, 2026",
-      "cfp_days_left": 30,
-      "cfp_state": "open",
-      "id": "6345b6b291f66e55"
-    },
-    {
       "name": "Day of Data and AI - Houston",
       "url": "https://dayofdata.org/2026-12-05-dayofdata1162/",
       "start": "2026-12-04",
@@ -125,7 +61,7 @@
       "anchor": false,
       "location": "Houston, TX, USA",
       "date_label": "Dec 4\u20135, 2026",
-      "cfp_days_left": -58,
+      "cfp_days_left": -59,
       "cfp_state": "closed",
       "id": "34d62335456f7920"
     },
@@ -221,7 +157,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -31,
+      "cfp_days_left": -32,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -373,7 +309,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -24,
+      "cfp_days_left": -25,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -433,7 +369,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 47,
+      "cfp_days_left": 46,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
