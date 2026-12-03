@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 03:16",
-  "window_start": "2026-12-02",
-  "window_end": "2027-03-04",
+  "generated_at": "2026-12-03 03:16",
+  "window_start": "2026-12-03",
+  "window_end": "2027-03-05",
   "count": 21,
   "warnings": [],
   "events": [
@@ -61,7 +61,7 @@
       "anchor": false,
       "location": "Houston, TX, USA",
       "date_label": "Dec 4\u20135, 2026",
-      "cfp_days_left": -59,
+      "cfp_days_left": -60,
       "cfp_state": "closed",
       "id": "34d62335456f7920"
     },
@@ -157,7 +157,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -32,
+      "cfp_days_left": -33,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -309,7 +309,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -25,
+      "cfp_days_left": -26,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -369,7 +369,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 46,
+      "cfp_days_left": 45,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
