@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05 03:16",
-  "window_start": "2026-12-05",
-  "window_end": "2027-03-07",
-  "count": 20,
+  "generated_at": "2026-12-06 03:16",
+  "window_start": "2026-12-06",
+  "window_end": "2027-03-08",
+  "count": 21,
   "warnings": [],
   "events": [
     {
@@ -97,7 +97,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -35,
+      "cfp_days_left": -36,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -194,6 +194,37 @@
       "id": "85226f28eb77ab1e"
     },
     {
+      "name": "Databricks Sk\u00e5ne Meetup 2027",
+      "url": "https://usergroups.databricks.com/skane-databricks-user-group/",
+      "start": "2027-02-25",
+      "end": null,
+      "city": "Malmo",
+      "country": "Sweden",
+      "online": false,
+      "kind": "conference",
+      "source": "developers.events",
+      "source_url": "https://developers.events/",
+      "cfp_url": "https://sessionize.com/databricks-skane-meetup-feb-2027/",
+      "cfp_close": "2027-02-07",
+      "cfp_open": null,
+      "cfp_note": "",
+      "description": "",
+      "tags": [
+        "Data Engineering"
+      ],
+      "score": 10.0,
+      "matched": [
+        "databricks"
+      ],
+      "verified": false,
+      "anchor": false,
+      "location": "Malmo, Sweden",
+      "date_label": "Feb 25, 2027",
+      "cfp_days_left": 63,
+      "cfp_state": "open",
+      "id": "651c3cc14c6aae63"
+    },
+    {
       "name": "Data Council 2027",
       "url": "https://www.datacouncil.ai/",
       "start": "2027-03-23",
@@ -249,7 +280,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -28,
+      "cfp_days_left": -29,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -309,7 +340,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 43,
+      "cfp_days_left": 42,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
