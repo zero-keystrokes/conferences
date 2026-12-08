@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06 03:16",
-  "window_start": "2026-12-06",
-  "window_end": "2027-03-08",
-  "count": 21,
+  "generated_at": "2026-12-08 03:16",
+  "window_start": "2026-12-08",
+  "window_end": "2027-03-10",
+  "count": 22,
   "warnings": [],
   "events": [
     {
@@ -97,7 +97,7 @@
       "anchor": false,
       "location": "Online",
       "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -36,
+      "cfp_days_left": -38,
       "cfp_state": "closed",
       "id": "87701bd88e37cb15"
     },
@@ -131,6 +131,37 @@
       "cfp_days_left": null,
       "cfp_state": "unknown",
       "id": "24253917f42aa8bb"
+    },
+    {
+      "name": "What Does a Data Engineer Do?",
+      "url": "https://www.meetup.com/datatalks-meetups-global/events/317738330/",
+      "start": "2026-12-14",
+      "end": null,
+      "city": "",
+      "country": "",
+      "online": true,
+      "kind": "meetup",
+      "source": "meetup",
+      "source_url": "https://www.meetup.com/find/",
+      "cfp_url": "",
+      "cfp_close": null,
+      "cfp_open": null,
+      "cfp_note": "",
+      "description": "",
+      "tags": [
+        "Data Engineering"
+      ],
+      "score": 10.0,
+      "matched": [
+        "data engineer"
+      ],
+      "verified": false,
+      "anchor": false,
+      "location": "Online",
+      "date_label": "Dec 14, 2026",
+      "cfp_days_left": null,
+      "cfp_state": "unknown",
+      "id": "73e360a897af7c9b"
     },
     {
       "name": "QCon \u2014 qconferences series",
@@ -220,7 +251,7 @@
       "anchor": false,
       "location": "Malmo, Sweden",
       "date_label": "Feb 25, 2027",
-      "cfp_days_left": 63,
+      "cfp_days_left": 61,
       "cfp_state": "open",
       "id": "651c3cc14c6aae63"
     },
@@ -280,7 +311,7 @@
       "anchor": false,
       "location": "Redwood Shores, CA, USA",
       "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -29,
+      "cfp_days_left": -31,
       "cfp_state": "closed",
       "id": "4089336412fcd149"
     },
@@ -340,7 +371,7 @@
       "anchor": false,
       "location": "Amsterdam, Netherlands",
       "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 42,
+      "cfp_days_left": 40,
       "cfp_state": "open",
       "id": "eefac07abe5e79b4"
     },
@@ -619,7 +650,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately. \u00b7 [fetch failed: HTTP 403]",
+      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately.",
       "description": "Snowflake's annual data cloud conference.",
       "tags": [
         "flagship"
