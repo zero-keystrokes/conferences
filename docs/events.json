@@ -1,257 +1,14 @@
 {
-  "generated_at": "2026-12-09 03:16",
-  "window_start": "2026-12-09",
-  "window_end": "2027-03-11",
-  "count": 22,
-  "warnings": [],
+  "generated_at": "2026-12-10 03:17",
+  "window_start": "2026-12-10",
+  "window_end": "2027-03-12",
+  "count": 13,
+  "warnings": [
+    "developers.events unreachable (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>)",
+    "conference-data: no topic files fetched",
+    "meetup: all 84 queries failed"
+  ],
   "events": [
-    {
-      "name": "Apache Pinot Meetup: 2026 Year in Review",
-      "url": "https://www.meetup.com/apache-pinot/events/317305919/",
-      "start": "2026-12-10",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Analytics & Warehousing"
-      ],
-      "score": 8.0,
-      "matched": [
-        "apache pinot"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 10, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "1962fe231338b38f"
-    },
-    {
-      "name": "Christmas Power Data Platform 2026",
-      "url": "https://christmaspowerdataplatform.com/",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "conference",
-      "source": "developers.events",
-      "source_url": "https://developers.events/",
-      "cfp_url": "https://sessionize.com/christmas-power-data-platform-2026/",
-      "cfp_close": "2026-10-31",
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 10.0,
-      "matched": [
-        "data platform"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 11\u201312, 2026",
-      "cfp_days_left": -39,
-      "cfp_state": "closed",
-      "id": "87701bd88e37cb15"
-    },
-    {
-      "name": "Building Reliable Data Pipelines with AI Agents",
-      "url": "https://www.meetup.com/datatalks-meetups-global/events/317528615/",
-      "start": "2026-12-14",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 8.0,
-      "matched": [
-        "data pipeline"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 14, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "24253917f42aa8bb"
-    },
-    {
-      "name": "What Does a Data Engineer Do?",
-      "url": "https://www.meetup.com/datatalks-meetups-global/events/317738330/",
-      "start": "2026-12-14",
-      "end": null,
-      "city": "",
-      "country": "",
-      "online": true,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 10.0,
-      "matched": [
-        "data engineer"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Online",
-      "date_label": "Dec 14, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "73e360a897af7c9b"
-    },
-    {
-      "name": "QCon \u2014 qconferences series",
-      "url": "https://qconferences.com/",
-      "start": "2026-12-15",
-      "end": "2026-12-16",
-      "city": "",
-      "country": "",
-      "online": false,
-      "kind": "conference",
-      "source": "curated",
-      "source_url": "https://qconferences.com/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "Practitioner conference with consistently strong data/streaming architecture tracks. Each edition runs its own call for speakers, typically ~4 months ahead.",
-      "description": "Software architecture conference series with heavy data-engineering content.",
-      "tags": [
-        "flagship"
-      ],
-      "score": 0,
-      "matched": [],
-      "verified": true,
-      "anchor": true,
-      "location": "Location TBA",
-      "date_label": "Dec 15\u201316, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "307b4793ab9b1de6"
-    },
-    {
-      "name": "Paper Snowflake Check-In!",
-      "url": "https://www.meetup.com/san-francisco-neurodivergence-women-s-group/events/317569495/",
-      "start": "2026-12-20",
-      "end": null,
-      "city": "San Francisco",
-      "country": "USA",
-      "online": false,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering",
-        "Analytics & Warehousing"
-      ],
-      "score": 16.0,
-      "matched": [
-        "snowflake"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "San Francisco, USA",
-      "date_label": "Dec 20, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "85226f28eb77ab1e"
-    },
-    {
-      "name": "Entrepreneurs, Innovators and Everybody, Spark Your Creative Genius Poetically!",
-      "url": "https://www.meetup.com/svsei-org/events/317732137/",
-      "start": "2026-12-27",
-      "end": null,
-      "city": "San Jose",
-      "country": "USA",
-      "online": false,
-      "kind": "meetup",
-      "source": "meetup",
-      "source_url": "https://www.meetup.com/find/",
-      "cfp_url": "",
-      "cfp_close": null,
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 6.0,
-      "matched": [
-        "spark"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "San Jose, USA",
-      "date_label": "Dec 27, 2026",
-      "cfp_days_left": null,
-      "cfp_state": "unknown",
-      "id": "8d07ee9a9962f771"
-    },
-    {
-      "name": "Databricks Sk\u00e5ne Meetup 2027",
-      "url": "https://usergroups.databricks.com/skane-databricks-user-group/",
-      "start": "2027-02-25",
-      "end": null,
-      "city": "Malmo",
-      "country": "Sweden",
-      "online": false,
-      "kind": "conference",
-      "source": "developers.events",
-      "source_url": "https://developers.events/",
-      "cfp_url": "https://sessionize.com/databricks-skane-meetup-feb-2027/",
-      "cfp_close": "2027-02-07",
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 10.0,
-      "matched": [
-        "databricks"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Malmo, Sweden",
-      "date_label": "Feb 25, 2027",
-      "cfp_days_left": 60,
-      "cfp_state": "open",
-      "id": "651c3cc14c6aae63"
-    },
     {
       "name": "Data Council 2027",
       "url": "https://www.datacouncil.ai/",
@@ -266,7 +23,7 @@
       "cfp_url": "https://www.datacouncil.ai/speak",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Independent, deeply technical data conference \u2014 the closest thing to a pure data-engineering community event. Runs an open call for speakers.",
+      "cfp_note": "Independent, deeply technical data conference \u2014 the closest thing to a pure data-engineering community event. Runs an open call for speakers. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "Independent data engineering and data infrastructure conference.",
       "tags": [
         "flagship"
@@ -282,37 +39,6 @@
       "id": "3b0a2e9d67789d94"
     },
     {
-      "name": "Analytics and Data Summit 2027",
-      "url": "http://andouc.org",
-      "start": "2027-04-13",
-      "end": "2027-04-15",
-      "city": "Redwood Shores, CA",
-      "country": "USA",
-      "online": false,
-      "kind": "conference",
-      "source": "developers.events",
-      "source_url": "https://developers.events/",
-      "cfp_url": "https://sessionize.com/analytics-and-data-summit-2027",
-      "cfp_close": "2026-11-07",
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Analytics & Warehousing"
-      ],
-      "score": 6.0,
-      "matched": [
-        "analytics"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Redwood Shores, CA, USA",
-      "date_label": "Apr 13\u201315, 2027",
-      "cfp_days_left": -32,
-      "cfp_state": "closed",
-      "id": "4089336412fcd149"
-    },
-    {
       "name": "Google Cloud Next 2027",
       "url": "https://cloud.withgoogle.com/next",
       "start": "2027-04-13",
@@ -326,7 +52,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Sessions are largely curated by Google; the community/partner speaker call is announced on the site.",
+      "cfp_note": "Sessions are largely curated by Google; the community/partner speaker call is announced on the site. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "Google Cloud's flagship conference, including Dataflow/Pub-Sub streaming tracks.",
       "tags": [
         "flagship"
@@ -342,37 +68,6 @@
       "id": "3b45ed41c1eb20ec"
     },
     {
-      "name": "Domain-Driven Design Europe and Data Mesh Live 2027",
-      "url": "https://dddeurope.com/",
-      "start": "2027-05-31",
-      "end": "2027-06-04",
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "online": false,
-      "kind": "conference",
-      "source": "developers.events",
-      "source_url": "https://developers.events/",
-      "cfp_url": "https://sessionize.com/aardling27/",
-      "cfp_close": "2027-01-17",
-      "cfp_open": null,
-      "cfp_note": "",
-      "description": "",
-      "tags": [
-        "Data Engineering"
-      ],
-      "score": 10.0,
-      "matched": [
-        "data mesh"
-      ],
-      "verified": false,
-      "anchor": false,
-      "location": "Amsterdam, Netherlands",
-      "date_label": "May 31, 2027 \u2013 Jun 4, 2027",
-      "cfp_days_left": 39,
-      "cfp_state": "open",
-      "id": "eefac07abe5e79b4"
-    },
-    {
       "name": "Databricks Data + AI Summit 2027",
       "url": "https://www.databricks.com/dataaisummit",
       "start": "2027-06-21",
@@ -386,7 +81,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Runs an open Call for Proposals a few months before the event \u2014 watch the site for the submission window.",
+      "cfp_note": "Runs an open Call for Proposals a few months before the event \u2014 watch the site for the submission window. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "Databricks' flagship data, analytics and AI conference (Delta Lake / lakehouse).",
       "tags": [
         "flagship"
@@ -415,7 +110,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "The analytics-engineering community conference; runs an open call for speakers in the spring.",
+      "cfp_note": "The analytics-engineering community conference; runs an open call for speakers in the spring. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "dbt's analytics engineering conference.",
       "tags": [
         "flagship"
@@ -473,7 +168,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "No general open CFP. Most breakouts are invited or customer-submitted through the AWS Community/Partner call, announced on the site \u2014 worth watching if you want a session. \u00b7 next edition dates TBA",
+      "cfp_note": "No general open CFP. Most breakouts are invited or customer-submitted through the AWS Community/Partner call, announced on the site \u2014 worth watching if you want a session. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>] \u00b7 next edition dates TBA",
       "description": "AWS's flagship cloud and AI conference, with a large streaming/analytics track.",
       "tags": [
         "flagship"
@@ -502,7 +197,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "The ASF's annual conference \u2014 home to the Kafka, Flink, Iceberg, Pulsar and Airflow project communities. Runs an open CFP each year; the 2026 call has closed. \u00b7 next edition dates TBA",
+      "cfp_note": "The ASF's annual conference \u2014 home to the Kafka, Flink, Iceberg, Pulsar and Airflow project communities. Runs an open CFP each year; the 2026 call has closed. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>] \u00b7 next edition dates TBA",
       "description": "The Apache Software Foundation community conference.",
       "tags": [
         "flagship"
@@ -531,7 +226,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Confluent's flagship data-streaming event and the successor to Kafka Summit. Speaker submissions run ahead of each edition \u2014 watch the site for the open call. The London edition ran May 19-20, 2026. \u00b7 next edition dates TBA",
+      "cfp_note": "Confluent's flagship data-streaming event and the successor to Kafka Summit. Speaker submissions run ahead of each edition \u2014 watch the site for the open call. The London edition ran May 19-20, 2026. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>] \u00b7 next edition dates TBA",
       "description": "Apache Kafka and data streaming, from the people who maintain Kafka.",
       "tags": [
         "flagship"
@@ -560,7 +255,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "The site still advertises the Barcelona 2025 edition (Oct 13-16, 2025); no 2026 dates or CFP are published yet. Flink Forward traditionally opens its call for speakers roughly 4 months ahead.",
+      "cfp_note": "The site still advertises the Barcelona 2025 edition (Oct 13-16, 2025); no 2026 dates or CFP are published yet. Flink Forward traditionally opens its call for speakers roughly 4 months ahead. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "The Apache Flink community conference.",
       "tags": [
         "flagship"
@@ -618,7 +313,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Free online conference on high-performance / low-latency systems \u2014 very relevant to streaming internals. Dates not confirmed at build time.",
+      "cfp_note": "Free online conference on high-performance / low-latency systems \u2014 very relevant to streaming internals. Dates not confirmed at build time. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "Online conference about performance, concurrency and low-latency systems.",
       "tags": [
         "flagship"
@@ -634,6 +329,35 @@
       "id": "acb3762b8f176024"
     },
     {
+      "name": "QCon \u2014 qconferences series",
+      "url": "https://qconferences.com/",
+      "start": null,
+      "end": null,
+      "city": "",
+      "country": "",
+      "online": false,
+      "kind": "conference",
+      "source": "curated",
+      "source_url": "https://qconferences.com/",
+      "cfp_url": "",
+      "cfp_close": null,
+      "cfp_open": null,
+      "cfp_note": "Practitioner conference with consistently strong data/streaming architecture tracks. Each edition runs its own call for speakers, typically ~4 months ahead. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>] \u00b7 next edition dates TBA",
+      "description": "Software architecture conference series with heavy data-engineering content.",
+      "tags": [
+        "flagship"
+      ],
+      "score": 0,
+      "matched": [],
+      "verified": true,
+      "anchor": true,
+      "location": "Location TBA",
+      "date_label": "Dates TBA",
+      "cfp_days_left": null,
+      "cfp_state": "unknown",
+      "id": "1f5df9ae484ab4a0"
+    },
+    {
       "name": "Snowflake Summit",
       "url": "https://www.snowflake.com/en/summit/",
       "start": null,
@@ -647,7 +371,7 @@
       "cfp_url": "",
       "cfp_close": null,
       "cfp_open": null,
-      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately. \u00b7 [fetch failed: HTTP 403]",
+      "cfp_note": "Next edition's dates were not published on the page at build time \u2014 check back. Snowflake announces the agenda and any speaker call separately. \u00b7 [fetch failed: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>]",
       "description": "Snowflake's annual data cloud conference.",
       "tags": [
         "flagship"
